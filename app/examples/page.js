@@ -83,6 +83,6 @@ export default async function Examples() {
 }
 
 export const metadata = {
-  title: 'jsPerf - Example Benchmarks',
-  description: 'Browse example online javascript performance benchmarks',
+  title: 'JavaScript performance benchmark examples | jsPerf',
+  description: 'Explore example JavaScript performance benchmarks on jsPerf.app. Compare common JS patterns, run tests in your browser, or fork them as templates.',
 }

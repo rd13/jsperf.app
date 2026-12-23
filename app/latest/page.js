@@ -88,6 +88,6 @@ export default async function Latest() {
 }
 
 export const metadata = {
-  title: 'jsPerf - Latest Benchmarks',
-  description: 'Browse the latest online javascript performance benchmarks',
+  title: 'Latest JavaScript performance benchmarks | jsPerf',
+  description: 'Browse and run the latest community-submitted JavaScript performance benchmarks on jsPerf.app, the original jsPerf.com mirror.',
 }
