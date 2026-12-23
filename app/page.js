@@ -13,8 +13,8 @@ export default function Home(props) {
 }
 
 export const metadata = {
-  title: 'jsPerf - Online JavaScript performance benchmark - jsPerf.com mirror',
-  description: 'jsPerf.app is an online JavaScript performance benchmark test runner and jsperf.com mirror',
+  title: 'jsPerf - JavaScript benchmark & original jsPerf.com mirror',
+  description: 'jsPerf.app is the original jsperf.com mirror and online JavaScript performance benchmark test runner. Open-source, human-built and maintained.',
   alternates: {
     canonical: 'https://jsperf.app'
   }
