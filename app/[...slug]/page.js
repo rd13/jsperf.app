@@ -47,8 +47,8 @@ export async function generateMetadata({ params }) {
   } = pageData
 
   return {
-    title: `${title}${revision > 1 ? ` (v${revision})` : ''}`,
-    description: `${title}${revision > 1 ? ` (v${revision})` : ''} - Online Javascript Benchmark${mirror ? ' - jsPerf.com mirror' : ''}`
+    title: `${title}${revision > 1 ? ` (v${revision})` : ''} - JavaScript benchmark | jsPerf`,
+    description: `Run and compare "${title}${revision > 1 ? ` (v${revision})` : ''}" online in this JavaScript performance benchmark on jsPerf.app, the original jsPerf.com mirror.`
   }
 }
 
