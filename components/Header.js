@@ -74,7 +74,7 @@ export default function Header(props) {
       </nav>
       <section id="about" className={`${navState.about ? 'p-5 visible' : 'h-0 invisible'} border-solid border-2 border-gray-300`}>
         <p>
-          jsPerf.app is the original jsperf.com mirror, faithful to the classic JavaScript benchmark runner. Open-source, human-built and maintained.
+          jsPerf.app is the original jsperf.com mirror and online JavaScript performance benchmark test runner. Open-source, human-built and maintained.
         </p>
 
         <p className="my-4">
